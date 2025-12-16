@@ -1,0 +1,5 @@
+species,family,plant_habit,floral_symmetry,flower_shape,corolla_size_mm,primary_flower_color,corolla_type,inflorescence_type,inflorescence_flowers_n,anther_length_mm,anther_shape,anther_dehiscence
+Solanum elaeagnifolium,Solanaceae,herb,radial,stellate,25,purple,open,extra_axillary_simple,5,7.5,tapered,poricidal
+Solanum dulcamara,Solanaceae,vine,radial,stellate,17.5,purple,open,branched,20,5.25,oblong,poricidal_mixed
+Pedicularis parryi,Orobanchaceae,herb,bilateral,bilabiate,18,white,tubular,raceme,30,,,
+Pedicularis groenlandica,Orobanchaceae,herb,bilateral,bilabiate,6.5,purple,tubular,raceme,50,,,
